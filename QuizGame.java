@@ -8,7 +8,7 @@ public class QuizGame
         args)
     {
         boolean playAgain = true;
-        System.out.println("        JAVA QUIZ GAME");
+        System.out.println(" JAVA QUIZ GAME");
 
         while (playAgain)
         {
@@ -197,8 +197,14 @@ public class QuizGame
         System.out.println("\n7. How many continents are there?");
         System.out.println("1. 5");
         System.out.println("2. 6");
+
+
+
+
         System.out.println("3. 7");
+
         System.out.println("4. 8");
+
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
@@ -217,8 +223,14 @@ public class QuizGame
     {
         System.out.println("\n8. Which gas do humans breathe?");
         System.out.println("1. Oygen");
+        
         System.out.println("2. Carbon dioxide");
         System.out.println("3. red0x");
+
+
+
+
+
         System.out.println("4. hydrogen");
 
         System.out.print("Your answer: ");
@@ -232,13 +244,17 @@ public class QuizGame
 
         System.out.println("Wrong! The answer was Oxygen.");
         return 0;
+
     }    public static int question9()
     {
         System.out.println("\n9. Which keyword is used to create a class in Java?");
+
         System.out.println("1. function");
         System.out.println("2. define");
         System.out.println("3. class");
+
         System.out.println("4. object");
+
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
@@ -254,8 +270,10 @@ public class QuizGame
         System.out.println("\n10. Which symbol ends most Java statements?");
         System.out.println("1. .");
         System.out.println("2. :");
+
         System.out.println("3. ;");
         System.out.println("4. ,");
+
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
@@ -273,13 +291,13 @@ public class QuizGame
     public static void showResult(int score)
     {
         double percentage = score * 10;
-        System.out.println("          QUIZ RESULT");
+        System.out.println(" QUIZ RESULT");
         System.out.println("Score: " + score + "/10");
         System.out.println("Percentage: " + percentage + "%");
 
         if (score >= 9)
         {
-            System.out.println("Excellent! 🔥");
+            System.out.println("Excellent!");
         }
         else if (score >= 7)
         {
