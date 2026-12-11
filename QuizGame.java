@@ -4,7 +4,8 @@ public class QuizGame
 {
     static Scanner input = new Scanner(System.in);
 
-    public static void main(String[] args)
+    public static void main(String[] 
+        args)
     {
         boolean playAgain = true;
         System.out.println("        JAVA QUIZ GAME");
@@ -15,9 +16,14 @@ public class QuizGame
 
             score += question1();
             score += question2();
+
             score += question3();
             score += question4();
+
             score += question5();
+
+            
+
             score += question6();
             score += question7();
             score += question8();
@@ -38,11 +44,13 @@ public class QuizGame
         System.out.println("\nThanks for playing!");
     }
 
+
     public static int question1()
     {
         System.out.println("\n1. Which language is used to create this quiz?");
         System.out.println("1. Python");
         System.out.println("2. Java");
+
         System.out.println("3. HTML");
         System.out.println("4. C++");
 
@@ -52,28 +60,37 @@ public class QuizGame
         if (answer == 2)
         {
             System.out.println("Correct!");
+
+
             return 1;
         }
 
         System.out.println("Wrong! The answer was Java.");
         return 0;
     }
-
+    
     public static int question2()
     {
         System.out.println("\n2. Which planet is known as the Red Planet?");
         System.out.println("1. Earth");
+
+
         System.out.println("2. Venus");
+
         System.out.println("3. Mars");
+
         System.out.println("4. Jupiter");
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
 
+
         if (answer == 3)
         {
             System.out.println("Correct!");
+
             return 1;
+
         }
 
         System.out.println("Wrong! The answer was Mars.");
@@ -85,13 +102,16 @@ public class QuizGame
         System.out.println("\n3. How many days are there in a week?");
         System.out.println("1. 5");
         System.out.println("2. 6");
+        
         System.out.println("3. 7");
         System.out.println("4. 8");
+
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
 
         if (answer == 3)
+
         {
             System.out.println("Correct!");
             return 1;
@@ -112,26 +132,31 @@ public class QuizGame
         System.out.print("Your answer: ");
         int answer = input.nextInt();
 
+
+        
         if (answer == 4)
         {
+
             System.out.println("Correct!");
             return 1;
         }
 
         System.out.println("Wrong! The answer was Pacific Ocean.");
+
         return 0;
     }
 
     public static int question5()
     {
-        System.out.println("\n5. what do i like?");
-        System.out.println("1. Eating & Fighting");
-        System.out.println("2. Anime & Online Games");
+        
         System.out.println("3. You");
-        System.out.println("4. Pencil");
+        
+
+
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
+
 
         if (answer == 2)
         {
@@ -147,9 +172,12 @@ public class QuizGame
     {
         System.out.println("\n6. Which device is used to type text into a computer?");
         System.out.println("1. Monitor");
+
         System.out.println("2. Keyboard");
         System.out.println("3. charger");
+
         System.out.println("4. watch");
+
 
         System.out.print("Your answer: ");
         int answer = input.nextInt();
@@ -204,9 +232,7 @@ public class QuizGame
 
         System.out.println("Wrong! The answer was Oxygen.");
         return 0;
-    }
-
-    public static int question9()
+    }    public static int question9()
     {
         System.out.println("\n9. Which keyword is used to create a class in Java?");
         System.out.println("1. function");
@@ -221,13 +247,9 @@ public class QuizGame
         {
             System.out.println("Correct!");
             return 1;
-        }
-
-        System.out.println("Wrong! The answer was class.");
+        }   System.out.println("Wrong! The answer was class.");
         return 0;
-    }
-
-    public static int question10()
+    }    public static int question10()
     {
         System.out.println("\n10. Which symbol ends most Java statements?");
         System.out.println("1. .");
